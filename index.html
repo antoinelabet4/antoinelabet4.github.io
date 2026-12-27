@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antoine Labet, IA appliquée à la banque, au private equity et à la finance</title>
+<meta name="claude:search" content="Site institutionnel d'Antoine Labet, consultant senior en banque et assurance chez Sia Partners. Dix réalisations d'IA agentique avec captures réelles, dont cinq en finance : modèle d'acquisition private equity et présentation investisseurs, Sia Private Banking Agent, Geopolitical Risk Index, réconciliation de reportings réglementaires, Agentic Accounting. Pages Réalisations, Méthode et Parcours (CV).">
+<meta name="description" content="Antoine Labet, consultant senior Banque et Assurance : agents IA pour la banque, le private equity et la finance d'entreprise, avec sources citées et validation humaine.">
+<meta name="theme-color" content="#0c2340">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>:root{--bg:#faf8f4;--paper:#fff;--ink:#14213d;--ink2:#46526b;--mute:#7b8498;--navy:#0c2340;--navy2:#16365f;--gold:#9c7a3c;--gold-soft:#efe6d3;--line:#e3ddd0;--line2:#d4ccba;--ok:#2f6b4f;--serif:'Source Serif 4','Georgia','Times New Roman',serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--maxw:1180px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:100}.skip:focus{left:12px;top:12px}
+
+/* en-tête */
+.topbar{background:var(--navy);color:#cdd6e4;font-size:12.5px;letter-spacing:.02em}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px}
+header.site{position:sticky;top:0;z-index:40;background:rgba(250,248,244,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{font-family:var(--serif);font-size:21px;font-weight:600;color:var(--navy);text-decoration:none;letter-spacing:.01em}
+.brand small{display:block;font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:-2px}
+nav.main{display:flex;gap:6px;align-items:center}
+nav.main a{font-size:14px;font-weight:500;color:var(--ink2);text-decoration:none;padding:8px 14px;border-radius:2px;border-bottom:2px solid transparent}
+nav.main a:hover{color:var(--navy)}
+nav.main a[aria-current=page]{color:var(--navy);border-bottom-color:var(--gold)}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:12px 22px;border:1px solid var(--navy);border-radius:2px;cursor:pointer;font-family:inherit;transition:background .2s}
+.btn:hover{background:var(--navy2)}
+.btn.ghost{background:transparent;color:var(--navy)}.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn.sm{padding:9px 16px;font-size:13px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* hero */
+.hero{padding:84px 0 64px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:64px;align-items:center}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:flex;gap:12px;align-items:center}
+.eyebrow:before{content:"";width:32px;height:1px;background:var(--gold)}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.4vw,54px);line-height:1.1;color:var(--navy);letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--gold)}
+.lead{font-size:18px;color:var(--ink2);max-width:600px;margin-top:24px}
+.hero-actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.panel{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--navy);padding:30px 32px;box-shadow:0 18px 40px -28px rgba(12,35,64,.4)}
+.panel h2{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:600;margin-bottom:6px}
+.panel ul{list-style:none}
+.panel li{padding:15px 0;border-bottom:1px solid var(--line)}.panel li:last-child{border:0;padding-bottom:0}
+.panel strong{display:block;font-family:var(--serif);font-size:18px;font-weight:600;color:var(--navy)}
+.panel span{font-size:14px;color:var(--ink2);line-height:1.5;display:block;margin-top:2px}
+
+/* bandeau chiffres */
+.figures{background:var(--navy);color:#fff}
+.figures .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.figures .wrap>div{padding:28px 24px;border-left:1px solid rgba(255,255,255,.14)}.figures .wrap>div:first-child{border-left:0;padding-left:0}
+.figures strong{display:block;font-family:var(--serif);font-size:34px;font-weight:500;color:#e8d3a2;line-height:1.1}
+.figures span{font-size:13.5px;color:#c4cfe0}
+
+/* sections */
+section.block{padding:84px 0 20px}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:44px}
+h2.title{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.2vw,40px);line-height:1.15;color:var(--navy)}
+.sec-head p{color:var(--ink2);font-size:16.5px}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
+
+/* cartes */
+.card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 22px 44px -30px rgba(12,35,64,.55);transform:translateY(-2px)}
+.card .shot{background:#eef0f4;border-bottom:1px solid var(--line);position:relative;overflow:hidden;aspect-ratio:16/9.5}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.badge{position:absolute;left:14px;bottom:14px;background:rgba(12,35,64,.92);color:#fff;font-size:11.5px;font-weight:500;padding:5px 10px;letter-spacing:.02em}
+.body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.kicker{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.card h3{font-family:var(--serif);font-size:25px;line-height:1.2;font-weight:600;color:var(--navy);margin:8px 0 10px}
+.card p{color:var(--ink2);font-size:15.5px}
+.points{list-style:none;margin:16px 0 4px}
+.points li{position:relative;padding-left:22px;font-size:14.5px;color:var(--ink2);margin-bottom:7px}
+.points li:before{content:"";position:absolute;left:0;top:.7em;width:10px;height:1px;background:var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
+.tags span{font-size:11.5px;font-weight:500;padding:3px 10px;background:var(--gold-soft);color:#6d5524}
+.more{margin-top:auto;padding-top:22px}
+.link{background:none;border:0;border-bottom:1px solid var(--gold);padding:0 0 3px;font:600 14px var(--sans);color:var(--navy);cursor:pointer}
+.link:hover{color:var(--gold)}
+.link:after{content:" →"}
+
+.feature{display:grid;grid-template-columns:.9fr 1.1fr;margin-bottom:32px}
+.feature .body{padding:40px 44px}
+.feature .collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:1px;background:var(--line);border-left:1px solid var(--line)}
+.feature .collage figure{background:#fff;position:relative;overflow:hidden}
+.feature .collage figure:first-child{grid-column:1/3;height:340px}.feature .collage figure:not(:first-child){height:210px}
+.feature .collage img{width:100%;height:100%;object-fit:cover;object-position:top left}.feature .collage figure:first-child img{object-position:top center}
+.feature .collage figcaption{position:absolute;left:10px;bottom:10px;background:rgba(12,35,64,.92);color:#fff;font-size:11px;padding:4px 9px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.card.wide .shot{aspect-ratio:auto;height:100%;min-height:280px;border-bottom:0;border-right:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.grid3 .card h3{font-size:21px}
+.sub{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:600;margin:64px 0 24px;display:flex;gap:16px;align-items:center}
+.sub:after{content:"";flex:1;height:1px;background:var(--line)}
+.sub.first{margin-top:0}
+
+/* méthode */
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line2)}
+.steps4 article{padding:30px 26px 30px 0;border-right:1px solid var(--line);padding-left:26px}
+.steps4 article:first-child{padding-left:0}.steps4 article:last-child{border-right:0}
+.steps4 span{font-family:var(--serif);font-size:15px;color:var(--gold);font-weight:600}
+.steps4 h3{font-family:var(--serif);font-size:21px;color:var(--navy);margin:8px 0 8px;font-weight:600}
+.steps4 p{font-size:15px;color:var(--ink2)}
+.quote{margin:56px 0 0;background:var(--navy);color:#fff;padding:44px 52px}
+.quote p{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#e8d3a2;font-weight:600}
+.quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,30px);line-height:1.35;margin-top:12px;font-weight:400}
+
+/* parcours */
+.cv-head{display:grid;grid-template-columns:170px 1fr;gap:40px;align-items:center;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.cv-photo{width:170px;height:170px;object-fit:cover;border:1px solid var(--line2);padding:6px;background:#fff}
+.cv-head h2{font-family:var(--serif);font-weight:500;font-size:40px;color:var(--navy);line-height:1.15}
+.cv-sub{color:var(--ink2);margin:10px 0 16px;max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:12.5px;font-weight:500;border:1px solid var(--line2);padding:4px 12px;color:var(--ink2);background:#fff}
+.about-links{display:flex;gap:18px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.text-link{font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.mail-line{font-size:13.5px;color:var(--mute);margin-top:12px}
+.cv-h{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:52px 0 6px;padding-bottom:12px;border-bottom:1px solid var(--navy)}
+.cv-item{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:24px 0;border-bottom:1px solid var(--line)}
+.cv-item time{font-size:14px;color:var(--mute);font-weight:500;padding-top:3px}
+.cv-item h4{font-family:var(--serif);font-size:20px;color:var(--navy);font-weight:600}
+.cv-item .role{color:var(--gold);font-size:14.5px;font-weight:600;margin:2px 0 8px}
+.cv-item ul{margin:6px 0 0 18px;color:var(--ink2);font-size:15px}
+.cv-item li{margin-bottom:5px}
+
+footer.site{margin-top:90px;background:var(--navy);color:#b8c4d8;font-size:13.5px}
+footer.site .wrap{display:flex;justify-content:space-between;gap:20px;padding-top:28px;padding-bottom:28px;flex-wrap:wrap}
+footer.site b{color:#fff;font-family:var(--serif);font-weight:500;font-size:17px}
+
+/* dialogue */
+dialog{border:0;padding:0;background:var(--paper);color:var(--ink);width:min(940px,94vw);max-height:92vh;margin:auto;box-shadow:0 40px 90px -30px rgba(12,35,64,.6);overflow:auto}
+dialog::backdrop{background:rgba(12,35,64,.62)}
+#dialog-content{padding:48px 52px 44px}
+.dialog-close{position:sticky;top:0;float:right;margin:12px 14px 0 0;width:40px;height:40px;border:1px solid var(--line2);background:#fff;font-size:22px;cursor:pointer;color:var(--navy);z-index:2}
+.d-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}.d-tags span{font-size:11.5px;padding:3px 10px;background:var(--gold-soft);color:#6d5524;font-weight:500}
+#dialog-title{font-family:var(--serif);font-size:34px;color:var(--navy);font-weight:500;line-height:1.15}
+.d-lead{font-size:17.5px;color:var(--ink2);margin:14px 0 26px}
+.d-video video{width:100%;background:#000;border:1px solid var(--line)}
+.d-shots{display:grid;gap:18px;margin:0 0 28px}
+.d-shots figure{border:1px solid var(--line)}.d-shots figcaption{font-size:12.5px;color:var(--mute);padding:8px 12px;border-top:1px solid var(--line);background:#fcfbf8}
+.d-story{border-left:3px solid var(--gold);background:var(--gold-soft);padding:20px 24px;margin:0 0 26px}
+.d-story h4{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#6d5524;margin-bottom:6px}
+.d-story p{font-family:var(--serif);font-size:17px;line-height:1.55;color:var(--ink)}
+.d-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px}
+.d-box h4{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;font-weight:600}
+.d-box ul{margin-left:18px;font-size:15px;color:var(--ink2)}.d-box li{margin-bottom:6px}.d-box p{font-size:15px;color:var(--ink2)}
+.d-links{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 26px}.d-links a{font-size:14px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--gold);text-decoration:none}
+.demo{border:1px solid var(--line);background:#fcfbf8;padding:22px 24px}
+.demo-head{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--ink2);margin-bottom:12px}
+.demo-head button{background:#fff;border:1px solid var(--line2);padding:6px 12px;font:600 12.5px var(--sans);cursor:pointer;color:var(--navy)}
+.steps{list-style:none}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 26px}
+.tier{border:1px solid var(--line2);background:#fff;padding:18px 18px 16px;display:flex;flex-direction:column}
+.tier h5{font:600 18px var(--serif);color:var(--navy);margin:0 0 4px}.tier .px{font:600 22px var(--serif);color:var(--gold)}.tier .px small{font:500 12.5px var(--sans);color:var(--ink2)}
+.tier .for{font-size:13px;color:var(--ink2);margin:6px 0 10px}.tier ul{list-style:none;margin:0 0 12px;padding:0;font-size:14px;color:var(--ink2)}.tier li{padding:3px 0 3px 18px;position:relative}.tier li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.tier .ex{margin-top:auto;font-size:13px;border-top:1px solid var(--line);padding-top:10px}.tier .ex a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold);margin-right:10px;white-space:nowrap}
+.chain{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:8px;counter-reset:c}
+.chain li{border:1px solid var(--line2);background:#fff;padding:12px 10px;font-size:12.5px;line-height:1.45;color:var(--ink2);position:relative;counter-increment:c}
+.chain li:before{content:counter(c);display:block;font:600 14px var(--serif);color:var(--gold);margin-bottom:2px}
+.chain li b{display:block;font:600 13px var(--sans);color:var(--navy);margin-bottom:4px}.chain li i{display:block;font-style:normal;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.chain li.ag{border-top:3px solid var(--navy)}.chain li.hu{border-top:3px solid var(--gold);background:#fbf6ea}
+.d-sub{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:6px 0 10px}.d-hint{font-size:13px;color:var(--ink2);margin:0 0 26px}
+.step{display:grid;grid-template-columns:120px 1fr auto;gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line);animation:in .4s both}
+.step .who{font-size:12px;font-weight:600;color:var(--navy);letter-spacing:.04em;text-transform:uppercase;padding-top:2px}
+.step p{font-size:14.5px;color:var(--ink2)}
+.step.human .who{color:var(--gold)}
+.step button{background:var(--navy);color:#fff;border:0;padding:6px 14px;font:600 12.5px var(--sans);cursor:pointer}
+.step .ok{color:var(--ok);font-weight:600;font-size:13px}
+.demo-note{font-size:12.5px;color:var(--mute);margin-top:12px}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.view[hidden]{display:none}
+.reveal{opacity:1}
+html:not(.no-js) .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+html:not(.no-js) .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html:not(.no-js) .reveal{opacity:1;transform:none;transition:none}.step{animation:none}}
+
+@media (max-width:960px){
+  .chain{grid-template-columns:1fr 1fr}.tiers{grid-template-columns:1fr}
+  .hero .wrap,.sec-head,.feature,.grid2,.d-cols{grid-template-columns:1fr}
+  .hero{padding:56px 0 44px}.hero .wrap{gap:40px}
+  .grid3{grid-template-columns:1fr 1fr}
+  .card.wide{display:block}
+  .card.wide .shot{height:auto;min-height:0;aspect-ratio:16/9.5;border-right:0;border-bottom:1px solid var(--line)}
+  .steps4{grid-template-columns:1fr 1fr}.steps4 article{border-bottom:1px solid var(--line);padding-left:0}
+  .figures .wrap{grid-template-columns:1fr 1fr}.figures .wrap>div:nth-child(3){border-left:0;padding-left:0}
+  .feature .collage{border-left:0;border-top:1px solid var(--line)}.feature .body{padding:30px 26px}
+  .sec-head{gap:14px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}.topbar .wrap{flex-direction:column;gap:2px}
+  header.site .wrap{height:auto;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+  nav.main{order:3;width:100%;overflow-x:auto}.header-cta{display:none}
+  .grid3{grid-template-columns:1fr}
+  .cv-head{grid-template-columns:1fr;gap:22px}.cv-item{grid-template-columns:1fr;gap:4px}
+  #dialog-content{padding:34px 22px 30px}.step{grid-template-columns:1fr}
+  .steps4{grid-template-columns:1fr}.steps4 article{padding:24px 0;border-right:0}
+  .quote{padding:30px 24px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div class="topbar"><div class="wrap"><span>Antoine Labet · Consultant senior, Banque &amp; Assurance</span><span>IA agentique appliquée à la banque, au private equity et à la finance d’entreprise</span></div></div>
+<header class="site"><div class="wrap">
+  <a class="brand" href="#projets">Antoine Labet<small>Conseil · IA appliquée à la finance</small></a>
+  <nav class="main" aria-label="Navigation principale">
+    <a href="#projets" data-nav="projets">Réalisations</a>
+    <a href="#methode" data-nav="methode">Méthode</a>
+    <a href="#parcours" data-nav="parcours">Parcours</a>
+  </nav>
+  <a class="btn sm header-cta" href="#parcours">Me contacter</a>
+</div></header>
+
+<main id="main">
+<div class="view" data-view="projets">
+
+<section class="hero"><div class="wrap">
+  <div class="reveal">
+    <p class="eyebrow">Banque · Private equity · Corporate finance</p>
+    <h1>L’IA agentique au service des métiers de la <em>banque et de l’investissement.</em></h1>
+    <p class="lead">Consultant senior chez Sia Partners (Banque &amp; Assurance), je conçois des agents qui consolident, rapprochent, modélisent et documentent, avec une validation humaine à chaque décision et des sources toujours visibles.</p>
+    <div class="hero-actions"><a class="btn" href="#finance">Voir les réalisations finance</a><a class="btn ghost" href="#parcours">Parcours et contact</a></div>
+  </div>
+  <aside class="panel reveal" aria-label="Domaines d’intervention">
+    <h2>Domaines d’intervention</h2>
+    <ul>
+      <li><strong>Banque et réglementaire</strong><span>Rapprochement de reportings réglementaires, outils de production pour la banque de financement et d’investissement.</span></li>
+      <li><strong>Private equity et corporate finance</strong><span>Modèle d’acquisition (QoE, sources et emplois, DSCR, waterfall, sensibilités) et présentation investisseurs tracée.</span></li>
+      <li><strong>Banque privée et gestion de patrimoine</strong><span>Consolidation multi-enveloppes, simulation fiscale, rapport conseiller.</span></li>
+      <li><strong>Risque et conformité</strong><span>Indice de risque géopolitique par pays pour les équipes risque des banques.</span></li>
+    </ul>
+  </aside>
+</div></section>
+
+<div class="figures"><div class="wrap">
+  <div><strong>10</strong><span>réalisations documentées</span></div>
+  <div><strong>6</strong><span>dans la finance, la banque et le PE</span></div>
+  <div><strong>2</strong><span>agents publiés sur Sia Agents</span></div>
+  <div><strong>Humain</strong><span>dans la boucle pour chaque décision sensible</span></div>
+</div></div>
+
+<section class="block" id="finance"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><p class="eyebrow">Réalisations</p><h2 class="title">Finance, banque et private equity</h2></div>
+    <p>Des outils pensés pour des équipes qui doivent justifier chaque chiffre : sources citées, contrôles automatiques, pistes d’audit. Les démonstrations n’utilisent que des données fictives ou publiques.</p>
+  </div>
+
+  <article class="card feature reveal" data-project="pe">
+    <div class="body">
+      <span class="kicker">Private equity · Corporate finance</span>
+      <h3>Modèle d’acquisition et présentation investisseurs</h3>
+      <p>À partir d’un dossier structuré, l’agent construit un modèle Excel à formules vivantes et une présentation de 18 diapositives dont chaque chiffre est tracé jusqu’à sa cellule.</p>
+      <ul class="points">
+        <li>13 onglets : QoE, benchmark, sources et emplois, trois scénarios, covenants DSCR, waterfall, prix cible, questions de due diligence</li>
+        <li>Chaque donnée porte une étiquette (vérifié, déclaratif, benchmark, estimation, hypothèse) et une source</li>
+        <li>Contrôles automatiques avant livraison, écarts et limites listés dans le classeur</li>
+      </ul>
+      <div class="tags"><span>QoE</span><span>LBO</span><span>DSCR</span><span>Waterfall</span><span>Due diligence</span></div>
+      <div class="more"><button class="link" data-open="pe">Voir le cas et l’histoire</button></div>
+    </div>
+    <div class="collage">
+      <figure><img src="media/pe-modele.jpg" alt="Onglet Synthèse du modèle : TRI brut et net, MOIC, DSCR, contrôles" loading="lazy" style="object-position:top center"><figcaption>Modèle Excel, onglet Synthèse (dossier fictif)</figcaption></figure>
+      <figure><img src="media/pe-ebitda.jpg" alt="Diapositive : pont d’EBITDA publié vers normalisé" loading="lazy"><figcaption>Pont d’EBITDA</figcaption></figure>
+      <figure><img src="media/pe-dscr.jpg" alt="Diapositive : DSCR par scénario et covenant" loading="lazy"><figcaption>DSCR et covenant</figcaption></figure>
+    </div>
+  </article>
+
+  <div class="grid2">
+    <article class="card reveal" data-project="privatebank">
+      <div class="shot"><img src="media/pb-dashboard.jpg" alt="Tableau de bord patrimonial consolidé : allocation par classe d’actifs, exposition géographique et sectorielle" loading="lazy"><span class="badge">Sia Agents · profil de test</span></div>
+      <div class="body">
+        <span class="kicker">Banque privée · Gestion de patrimoine</span>
+        <h3>Sia Private Banking Agent</h3>
+        <p>Un copilote pour conseillers : il consolide PEA, CTO, assurance-vie, immobilier et actifs privés, simule l’impact fiscal et prépare le rapport client.</p>
+        <ul class="points"><li>Vue consolidée, exposition par pays, secteur et devise</li><li>Comparaison PFU et barème progressif</li><li>Mode conseiller et mode client, rapport PDF</li></ul>
+        <div class="more"><button class="link" data-open="privatebank">Voir le cas et l’histoire</button></div>
+      </div>
+    </article>
+    <article class="card reveal" data-project="georisk">
+      <div class="shot"><img src="media/georisk-carte.jpg" alt="Carte thermique mondiale du risque géopolitique par pays" loading="lazy"><span class="badge">Sia Agents · données publiques</span></div>
+      <div class="body">
+        <span class="kicker">Risque · Conformité</span>
+        <h3>Geopolitical Risk Index</h3>
+        <p>Un score de risque par pays, de 0 à 100, issu des marchés de prédiction et rapproché d’une série historique de référence depuis 1985.</p>
+        <ul class="points"><li>Carte mondiale de 178 pays, détection d’anomalies</li><li>Vue rétrospective sur 44 pays, pondération réglable</li><li>Utile aux revues de gouvernance et stress tests</li></ul>
+        <div class="more"><button class="link" data-open="georisk">Voir le cas et l’histoire</button></div>
+      </div>
+    </article>
+    <article class="card reveal" data-project="reco">
+      <div class="shot" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0c2340,#16365f)"><div style="color:#fff;text-align:center;padding:24px"><div style="font-family:var(--serif);font-size:54px;color:#e8d3a2;line-height:1">99,4 %</div><div style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:8px;color:#c4cfe0">lignes rapprochées · exemple fictif</div></div></div>
+      <div class="body">
+        <span class="kicker">Réglementaire · Opérations</span>
+        <h3>Réconciliation de reportings réglementaires</h3>
+        <p>Rapprocher deux reportings, expliquer chaque écart restant et conserver la piste d’audit de chaque décision de validation.</p>
+        <ul class="points"><li>Chargement de fichiers volumineux par morceaux</li><li>Écarts regroupés par cause probable</li><li>Décisions journalisées (auteur, horodatage)</li></ul>
+        <div class="more"><button class="link" data-open="reco">Voir le cas et l’histoire</button></div>
+      </div>
+    </article>
+    <article class="card reveal" data-project="compta">
+      <div class="shot"><img src="media/aa_20.jpg" alt="Agentic Accounting, copilote comptable" loading="lazy" style="object-position:50% 40%"><span class="badge">Vidéo de présentation</span></div>
+      <div class="body">
+        <span class="kicker">Finance d’entreprise · Trésorerie</span>
+        <h3>Agentic Accounting</h3>
+        <p>Le copilote comptable de mes sociétés : pièces manquantes, rapprochement bancaire et calendrier légal, en lecture seule et avec sources officielles.</p>
+        <ul class="points"><li>Connexions bancaires en lecture seule</li><li>Détection des justificatifs manquants</li><li>Hébergement sur serveur personnel</li></ul>
+        <div class="more"><button class="link" data-open="compta">Voir le cas et la vidéo</button></div>
+      </div>
+    </article>
+    <article class="card wide reveal" data-project="polymarket">
+      <div class="shot" style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0c2340,#16365f)"><div style="color:#fff;text-align:center;padding:24px"><div style="font-family:var(--serif);font-size:34px;color:#e8d3a2;line-height:1.15">Alerte, puis simulation,<br>puis seulement le réel</div><div style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:12px;color:#c4cfe0">Robot de copy-trading · mode alerte</div></div><span class="badge">Dépôt privé</span></div>
+      <div class="body">
+        <span class="kicker">Marchés · Trading algorithmique</span>
+        <h3>Robot de copy-trading Polymarket</h3>
+        <p>Un agent qui note les meilleurs portefeuilles de la plateforme de prédiction, suit leurs prises de position et alerte sur Telegram, avec des garde-fous de risque avant toute exécution.</p>
+        <ul class="points"><li>Score des portefeuilles : rendement, réussite, volume, Sharpe, récence</li><li>Filtres de prix, d’écart acheteur/vendeur, de liquidité et de délai</li><li>Portefeuille simulé, plafond de pertes, trading réel verrouillé</li></ul>
+        <div class="more"><button class="link" data-open="polymarket">Voir le cas et l’histoire</button></div>
+      </div>
+    </article>
+  </div>
+
+  <p class="sub">Orchestration multi-agents et produits</p>
+  <div class="grid3">
+    <article class="card reveal" data-project="hotel">
+      <div class="shot"><img src="media/hotel-bb-siege.jpg" alt="Siège Hôtel B&amp;B : bureaux des agents et conversation" loading="lazy"><span class="badge">Données fictives</span></div>
+      <div class="body"><span class="kicker">Orchestration · Acquisition</span><h3>Hôtel B&amp;B, le siège d’agents</h3><p>Une équipe d’agents qui détecte, suit et analyse des hôtels à reprendre, avec mémoire partagée et validation humaine.</p><div class="more"><button class="link" data-open="hotel">Voir le cas</button></div></div>
+    </article>
+    <article class="card reveal" data-project="hostop">
+      <div class="shot"><img src="media/hostop-dashboard.jpg" alt="Tableau de bord HostOp" loading="lazy"></div>
+      <div class="body"><span class="kicker">Produit · Hospitalité</span><h3>Hostop</h3><p>Une application gratuite pour propriétaires de locations courte durée : messages, séjours et ménage au même endroit.</p><div class="more"><button class="link" data-open="hostop">Voir le cas</button></div></div>
+    </article>
+    <article class="card reveal" data-project="theresa">
+      <div class="shot"><img src="media/theresa-galerie.jpg" alt="Site Theresa Suites" loading="lazy"></div>
+      <div class="body"><span class="kicker">Site en ligne · Hospitalité</span><h3>Theresa Suites et ses workflows</h3><p>Le site de trois suites à Giverny, et la chaîne de publication Instagram validée par un humain.</p><div class="more"><button class="link" data-open="theresa">Voir le cas</button></div></div>
+    </article>
+    <article class="card wide reveal" data-project="conseil">
+      <div class="shot"><img src="media/hostop-conseil-s1.jpg" alt="Dossier exemple HostOp pour La Galerie : texte source, titre et description proposés" loading="lazy"><span class="badge">Dossier exemple · PDF</span></div>
+      <div class="body">
+        <span class="kicker">Conseil · Hospitalité</span>
+        <h3>HostOp Conseil, l’agent d’optimisation d’annonces</h3>
+        <p>Un service de conseil, séparé de l’application de conciergerie : des agents analysent l’annonce et rédigent le dossier, un humain valide et envoie les slides.</p>
+        <ul class="points"><li><b>Annonce Express</b> : titre et description prêts à publier</li><li><b>Annonce Optimisée</b> : plus ordre des photos et brief de prises de vue</li><li><b>Multi-plateforme bilingue</b> : Airbnb et Booking.com, français et anglais</li><li>Suite d’agents : qualification, audit, rédaction, relecture, puis slides envoyées après validation humaine</li></ul>
+        <div class="more"><button class="link" data-open="conseil">Voir le cas et l’histoire</button></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+</div>
+
+<div class="view" data-view="methode" hidden>
+<section class="block"><div class="wrap">
+  <div class="sec-head reveal"><div><p class="eyebrow">Méthode</p><h2 class="title">Du processus flou au système fiable</h2></div><p>Je combine cadrage produit, compréhension métier et construction rapide. L’objectif n’est pas d’ajouter de l’IA partout, mais de rendre un flux plus simple, plus traçable et plus robuste.</p></div>
+  <div class="steps4 reveal">
+    <article><span>01</span><h3>Cartographier le travail</h3><p>Décisions, exceptions, sources, risques et points de contrôle, avant de parler de modèles.</p></article>
+    <article><span>02</span><h3>Composer l’équipe</h3><p>Un rôle clair par agent, des sorties structurées et des passages de relais observables.</p></article>
+    <article><span>03</span><h3>Encadrer l’autonomie</h3><p>Permissions minimales, sources visibles, données de test et validation humaine là où elle compte.</p></article>
+    <article><span>04</span><h3>Livrer et auditer</h3><p>Tests de bout en bout, contrôles automatiques et limites écrites noir sur blanc.</p></article>
+  </div>
+  <div class="quote reveal"><p>Principe directeur</p><blockquote>« L’agent doit rendre le travail plus lisible, pas devenir une nouvelle boîte noire. »</blockquote></div>
+</div></section>
+</div>
+
+<div class="view" data-view="parcours" hidden>
+<section class="block"><div class="wrap">
+<div id="about" class="reveal">
+    <div class="cv-head">
+      <img class="cv-photo" src="media/antoine.jpg" alt="Portrait d’Antoine Labet" width="160" height="160">
+      <div>
+        <p class="eyebrow">Parcours</p>
+        <h2>Antoine Labet</h2>
+        <p class="cv-sub">Consultant senior en banque et assurance, entrepreneur, je construis des agents IA pour la finance, l’hospitalité et les opérations.</p>
+        <div class="chips"><span>Anglais courant</span><span>Scrum PSM I</span><span>IA agentique</span><span>Paris</span></div>
+        <div class="about-links"><a href="mailto:antoinelabet@gmail.com" class="btn">Me contacter</a><a href="https://github.com/antoinelabet4" target="_blank" rel="noreferrer noopener" class="text-link">GitHub</a></div>
+        <p class="mail-line">Ou directement : <b>antoinelabet@gmail.com</b></p>
+      </div>
+    </div>
+
+    <h3 class="cv-h">Expériences professionnelles</h3>
+    <article class="cv-item"><time>2025 –</time><div><h4>Sia Partners · Paris</h4><p class="role">Consultant senior, secteur Banque &amp; Assurance</p><ul><li>Rapprochement de deux rapports réglementaires via un outil de production sur mesure.</li><li>Cadrage et livraison d’un outil de production pour le recensement des participations equity et private equity.</li><li>Livraison de plusieurs agents IA bancaires et géopolitiques.</li></ul></div></article>
+    <article class="cv-item"><time>2022 – 2024</time><div><h4>Theodo Fintech (ex-Sipios) · Paris</h4><p class="role">Directeur de projet, Product Owner, Staffing Manager</p><ul><li><b>Directeur de projet :</b> étude de faisabilité de la migration de procédures stockées d’un monolithe vers des microservices ; développement d’une messagerie pour des asset managers et des distributeurs ; management d’une équipe de 10 personnes et négociation des contrats clients.</li><li><b>Staffing Manager :</b> staffing des équipes sur les projets clients (60 employés), définition de la stratégie de staffing, création d’une gouvernance au sein du groupe, suivi des KPI.</li><li><b>Product Owner :</b> mise en place d’un outil de screening de transactions financières pour une Paytech.</li></ul></div></article>
+    <article class="cv-item"><time>2019 – 2020</time><div><h4>Stanwell Consulting · Paris</h4><p class="role">Consultant, Management et Transformation</p><ul><li><b>CIO Office, assurance :</b> Chief of Staff du CIO (gestion du quotidien COMEX/CODIR, définition de la stratégie DSI) et pilotage de bout en bout du plan d’internalisation de 100 ETP pour sécuriser les compétences clés et réduire les coûts.</li><li><b>Projets internes :</b> gestion de la flotte téléphonique, étude de marché sur la mobilité française, création du club de culture et recherche sur le modèle des plateformes GAFA, avec les événements associés.</li></ul></div></article>
+
+    <h3 class="cv-h">Entrepreneuriat</h3>
+    <article class="cv-item"><time>2025 –</time><div><h4>Labet Hospitalité · Paris</h4><p class="role">Société para-hôtelière exploitant Theresa Suites, Giverny</p><ul><li>3 suites de luxe à Giverny.</li><li>Conciergerie agentique.</li></ul></div></article>
+    
+    <article class="cv-item"><time>2020 – 2022</time><div><h4>Labet&amp;Cie · Paris</h4><p class="role">Fondateur, vente de produits de charcuterie</p></div></article>
+
+    <h3 class="cv-h">Éducation</h3>
+    <article class="cv-item"><time>2014 – 2018</time><div><h4>EDHEC Business School · Lille</h4><p class="role">Double Master en Management / Entrepreneurship &amp; Innovation</p></div></article>
+    <article class="cv-item"><time>2012 – 2014</time><div><h4>Université Panthéon-Assas Paris II · Paris</h4><p class="role">Licence d’Économie-Gestion</p></div></article>
+
+    <h3 class="cv-h">Expériences personnelles</h3>
+    <article class="cv-item"><time>2024 – 2025</time><div><h4>Croix-Rouge</h4><p class="role">Épicerie solidaire et maraudes</p></div></article>
+    <article class="cv-item"><time>2024 – 2025</time><div><h4>Latitude</h4><p class="role">Open Data University et « One Hour to Change the World »</p></div></article>
+    
+    <article class="cv-item"><time>2014 – 2016</time><div><h4>La Croisée des Talents · Star’EC, EDHEC · Lille</h4></div></article>
+  </div>
+</div></section>
+</div>
+</main>
+
+<footer class="site"><div class="wrap"><b>Antoine Labet</b><span>Paris · Portfolio IA agentique · 2026</span></div></footer>
+
+<dialog id="case-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Fermer">×</button><div id="dialog-content"></div></dialog>
+
+<script>document.documentElement.classList.remove('no-js');
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  var rv=$$('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+    rv.forEach(function(el){io.observe(el)});
+  }else{rv.forEach(function(el){el.classList.add('in')})}
+
+  var MAP={projets:'projets',projects:'projets',finance:'projets',methode:'methode',method:'methode',parcours:'parcours',about:'parcours'};
+  function route(){
+    var h=(location.hash||'').slice(1),v=MAP[h]||'projets';
+    $$('.view').forEach(function(el){el.hidden=el.dataset.view!==v});
+    $$('[data-nav]').forEach(function(a){if(a.dataset.nav===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    var t=h==='finance'?$('#finance'):null;
+    if(t)t.scrollIntoView();else window.scrollTo(0,0);
+    document.title=({projets:'Réalisations',methode:'Méthode',parcours:'Parcours'})[v]+' — Antoine Labet, IA appliquée à la finance';
+  }
+  window.addEventListener('hashchange',route);route();
+
+  var CASES={
+    pe:{title:'Modèle d’acquisition et présentation investisseurs',tags:['Private equity','Corporate finance','Dossier fictif'],
+      shots:[['media/pe-modele.jpg','Onglet Synthèse du modèle Excel : TRI brut et net, MOIC, DSCR, contrôles de livraison (dossier fictif « Hôtel des Embruns »)'],['media/pe-ebitda.jpg','Présentation, diapositive 8 : pont d’EBITDA publié vers normalisé'],['media/pe-dscr.jpg','Présentation, diapositive 12 : DSCR par scénario face au covenant']],
+      lead:'Un agent finance construit, à partir d’un dossier structuré, un modèle d’acquisition en formules vivantes puis une présentation investisseurs de 18 diapositives. Les captures ci-dessous proviennent du dossier fictif livré avec le code.',
+      story:'En discutant avec un ami qui voulait reprendre un hôtel, je lui ai proposé de mettre en place un outil pour l’aider dans ses analyses. Un modèle financier exige la même discipline qu’un dossier de private equity : EBITDA normalisé, benchmark, structure de dette, covenants, scénarios. J’ai donc écrit des normes propres de modélisation et de présentation, en lien avec son projet, puis construit l’outil qui les applique et signale chaque écart au lieu de le masquer. Cet outil est intégré au siège d’agents présenté plus bas, qui orchestre la veille, l’analyse et les livrables de son projet.',
+      problem:['Un chiffre sans source ni statut (vérifié, déclaratif, estimation) ne résiste pas à une due diligence.','Les modèles et les présentations divergent dès qu’un chiffre est retapé à la main.','Les limites d’un modèle sont rarement écrites.'],
+      how:['Chaque donnée est étiquetée et sourcée, sinon le dossier est refusé en nommant la donnée.','Classeur de 13 onglets : QoE, benchmark, sources et emplois, scénarios base, upside et downside, sensibilités, prix cible, journal d’écarts, questions de due diligence.','Onze contrôles avant livraison : formules sans erreur, trésorerie, sources égales emplois, covenant DSCR, multiple de sortie justifié.','La présentation lit uniquement l’onglet d’export : aucun chiffre financier n’est saisi dans les textes.'],
+      guard:'Le moteur ne remplace pas le jugement. Les limites sont écrites dans le classeur (modèle annuel, fiscalité de cession non modélisée, sensibilités statiques). Le module est livré mais reste en cours de validation métier : seule la validation de mes fiches par un humain l’active.',
+      demo:'Génération d’un dossier (fictif)',
+      note:'Données fictives du dossier d’exemple. Le code est dans un dépôt privé.',
+      steps:[['Dossier','Dossier JSON chargé : chaque donnée porte une étiquette et une source.'],['Modèle','13 onglets générés, 1 690 formules recalculées sans écart.'],['Contrôles','11 contrôles de livraison passés.'],['H','Relire le journal d’écarts avant toute diffusion ?'],['Présentation','18 diapositives générées, chaque chiffre tracé vers sa cellule.']]},
+
+    privatebank:{title:'Sia Private Banking Agent',tags:['Sia Agents','Banque privée','Gestion de patrimoine'],
+      links:[['Page de l’agent sur Sia Agents','https://siagents.ai/agents/sia-private-banking-agent'],['Code source (GitHub)','https://github.com/antoinelabet4/privatebanking'],['Version de démonstration','https://antoinelabet4.github.io/privatebanking/']],
+      shots:[['media/pb-dashboard.jpg','Vue patrimoniale consolidée : allocation, exposition géographique, sectorielle et devise (profil de test de 1,5 M€)'],['media/pb-immobilier.jpg','Onglet Immobilier : valeur du parc, dette restante, cash-flow, rendement']],
+      lead:'Un copilote IA pour conseillers en gestion de patrimoine et banquiers privés. Captures réalisées sur le profil de test intégré à l’application, aucune donnée client.',
+      story:'Avant de conseiller, un banquier privé passe un temps considérable à rassembler les actifs d’un client répartis entre PEA, CTO, assurance-vie, immobilier et actifs privés. J’ai voulu une vue consolidée unique, où la fiscalité est simulée avant la recommandation et où le conseiller garde la main sur chaque hypothèse.',
+      problem:['Les actifs d’un client sont éclatés entre plusieurs enveloppes et plusieurs établissements.','La consolidation manuelle prend du temps avant même de conseiller.','Une recommandation doit s’appuyer sur la fiscalité et le profil du client.'],
+      how:['Consolide les positions et les enrichit avec des données de marché et les règles fiscales françaises.','Contrôle la complétude des données, puis simule (PFU ou barème progressif, scénarios sur assurance-vie).','Produit tableau de bord, analyse de patrimoine et rapport PDF, en mode conseiller ou client, en français et en anglais.'],
+      guard:'L’agent est un copilote : il prépare, le conseiller décide. La démonstration publique demande la clé API de l’utilisateur, stockée localement dans son navigateur.',
+      demo:'Parcours de l’agent',
+      note:'Étapes décrites sur la page publique de l’agent.',
+      steps:[['Consolidation','Positions multi-enveloppes regroupées et enrichies.'],['Contrôle','Complétude des données du client vérifiée.'],['Simulation','Comparaison fiscale PFU et barème progressif.'],['H','Le conseiller valide les hypothèses avant la recommandation.'],['Rapport','Rapport généré en mode conseiller ou client.']]},
+
+    polymarket:{title:'Robot de copy-trading Polymarket',tags:['Trading algorithmique','Marchés de prédiction','Gestion du risque'],
+      lead:'Un agent Python qui sélectionne les meilleurs portefeuilles de Polymarket, surveille leurs positions et envoie des alertes Telegram. Il fonctionne en mode alerte : les positions sont simulées et suivies, sans ordre réel.',
+      story:'Je voulais construire un robot de trading depuis longtemps. Après avoir analysé le trading de cryptomonnaies, le constat était net : il faut trop de données et un modèle trop complexe pour un avantage incertain. Le copy trading change le problème. Il permet de construire une brique de scoring des traders, fondée sur des critères chiffrés, et une brique d’exécution automatisée des ordres, avec des filtres de risque. Polymarket sert de terrain : ses données de portefeuilles sont publiques et le carnet d’ordres est accessible par API. Les deux briques sont conçues pour être dupliquées sur d’autres plateformes, crypto notamment.',
+      problem:['Un classement de gains bruts ne distingue pas la chance de la méthode.','Copier trop tard ou sur un marché peu liquide détruit l’avantage.','Sans plafond de pertes, une série perdante s’accumule sans alerte.'],
+      how:['Sélection de portefeuilles par un score composite : rendement, taux de réussite, volume, ratio de Sharpe et récence, recalculé chaque jour.','Surveillance de l’activité de chaque portefeuille environ toutes les minutes, avec un identifiant par opération pour ne jamais alerter deux fois.','Filtres avant copie : fourchette de prix, écart acheteur/vendeur maximal, volume du marché, délai maximal depuis l’opération d’origine, taille limitée à une part de la liquidité du carnet d’ordres.','Portefeuille de simulation : capital, taille de position, nombre de positions ouvertes plafonné, pause automatique si la perte dépasse un seuil, suivi des résultats par catégorie.','Résolution des marchés détectée, puis gain ou perte simulé calculé et notifié sur Telegram.'],
+      guard:'Le robot reste en mode alerte. Le trading réel est verrouillé deux fois (mode d’exploitation et interrupteur explicite), la taille d’ordre réelle est plafonnée, et le document de pré-vol liste ce qui manque avant tout vrai capital, dont la validation de la clôture automatique des positions. Aucun résultat de performance n’est présenté ici : la période de simulation est trop courte pour conclure.',
+      demo:'Parcours d’un signal',
+      note:'Dépôt privé, aucune capture d’écran publique : le produit est un flux d’alertes Telegram. Aucune performance chiffrée n’est affichée.',
+      steps:[['Scoring','Portefeuilles classés selon le score composite.'],['Surveillance','Nouvelle position détectée chez un portefeuille suivi.'],['Filtres','Prix, liquidité, écart et délai contrôlés.'],['Simulation','Position simulée ouverte, plafonds de risque appliqués.'],['H','Décision humaine avant tout passage au trading réel.']]},
+
+    georisk:{title:'Geopolitical Risk Index',tags:['Sia Agents','Risque','Conformité'],
+      links:[['Page de l’agent sur Sia Agents','https://siagents.ai/agents/polymarket-geopolitical-risk-index'],['Version de démonstration','https://antoinelabet4.github.io/polymarket-georisk/'],['Code source (GitHub)','https://github.com/antoinelabet4/polymarket-georisk']],
+      shots:[['media/georisk-retro.jpg','Vue rétrospective : indice composite GPR et EPU pour la France depuis 2020, événements détectés, pondération réglable'],['media/georisk-carte.jpg','Vue prospective : carte mondiale du risque par pays, issue des marchés de prédiction']],
+      lead:'Deux approches complémentaires pour mesurer le risque géopolitique : une série historique sur 44 pays depuis 1985, et une carte en temps réel de 178 pays nourrie par les marchés de prédiction.',
+      story:'Le risque géopolitique se suit souvent de façon qualitative et tardive, alors que les revues de gouvernance et les stress tests demandent des indicateurs comparables d’un pays à l’autre. J’ai voulu un indicateur quantifié, explicable et daté, capable de distinguer un vrai signal d’un simple bruit.',
+      problem:['Un suivi qualitatif et tardif du risque pays.','Des indicateurs difficilement comparables entre pays.','Un besoin de distinguer signal et bruit.'],
+      how:['Indice composite GPR (Caldara et Iacoviello) et EPU, normalisé en Z-score, avec seuil de détection et événements annotés.','Marchés de prédiction (Polymarket, Manifold) alignés sur le Global Peace Index pour un score pays de 0 à 100.','Pondération réglable entre les deux composantes, bilingue.'],
+      guard:'Les scores sont rapprochés de séries historiques de référence et les anomalies sont signalées avec leur contexte. Polymarket est utilisé en lecture seule.',
+      demo:'Parcours de l’agent',
+      note:'Étapes décrites sur la page publique de l’agent. Captures : vue rétrospective rendue localement, carte issue de la page d’accueil.',
+      steps:[['Ingestion','Marchés et indices de référence chargés.'],['Classification','Événements classés par gravité.'],['Scoring','Score de risque pays de 0 à 100.'],['Détection','Ruptures et anomalies repérées.'],['H','L’analyste risque revoit les alertes avant diffusion.']]},
+
+    reco:{title:'Réconciliation de reportings réglementaires',tags:['Réglementaire','Banque','Opérations'],
+      lead:'Un assistant qui rapproche deux reportings, explique chaque écart restant et prépare la validation métier avec une piste d’audit exploitable.',
+      story:'Le rapprochement de reportings réglementaires est un travail que je connais de l’intérieur : constater un écart prend une minute, le comprendre et le justifier prend la journée. J’ai voulu un outil où chaque écart arrive avec une cause probable et où chaque décision de validation reste traçable.',
+      problem:['Deux sources censées dire la même chose divergent.','Comprendre un écart prend plus de temps que le constater.','La validation exige de savoir qui a décidé quoi, et pourquoi.'],
+      how:['Chargement de fichiers volumineux par morceaux, avec reprise.','Rapprochement automatique de deux fichiers.','Explication de chaque écart restant et préparation de la validation métier.'],
+      guard:'Piste d’audit complète : chaque rapprochement et chaque décision sont journalisés. Les chiffres de la démonstration sont fictifs, aucune donnée réelle.',
+      demo:'Rapprochement de deux fichiers fictifs',
+      steps:[['Rapprochement','REPORT_A et REPORT_B comparés : 99,4 % des lignes rapprochées.'],['Explication','Écarts regroupés par cause probable (arrondi, date de valeur, libellé).'],['H','Valider les écarts expliqués ?'],['Audit','Décision journalisée avec l’auteur et l’horodatage.']]},
+
+    compta:{title:'Agentic Accounting',tags:['Finance d’entreprise','Trésorerie','Auto-hébergé'],
+      video:{src:'media/agentic-accounting.mp4',poster:'media/aa_20.jpg'},
+      shots:[['media/aa_46.jpg','Lecture automatique des factures : date, montants, numéro'],['media/aa_83.jpg','Calendrier légal : chaque règle cite sa source officielle']],
+      lead:'Le copilote comptable de mes sociétés : plusieurs sociétés, plusieurs banques, un expert-comptable. Il se connecte aux outils bancaires et comptables en lecture seule et prépare le travail sans agir à ma place.',
+      story:'Gérer plusieurs sociétés (conseil, holding, hospitalité) multiplie les justificatifs en vrac et les échéances légales. J’ai voulu un copilote qui signale ce qui manque, rapproche les paiements et cite sa source pour chaque règle, tout en restant hébergé chez moi.',
+      problem:['Des justificatifs qui arrivent en vrac par plusieurs canaux.','Des échéances légales faciles à rater.','Un contrôle sans source officielle n’est pas exploitable.'],
+      how:['Synchronisation bancaire : chaque pièce manquante est signalée.','Lecture automatique des factures.','Rapprochement des pièces et des paiements, validé par un humain.','Calendrier légal avec source officielle et niveau de confiance par date.'],
+      guard:'Hébergé sur mon propre serveur. Lecture seule : aucun virement, aucune déclaration sans ma validation.',
+      demo:'Revue de la journée',
+      note:'Images tirées de la vidéo de présentation.',
+      steps:[['Pièces','Facture lue : date, montants et numéro extraits.'],['Rapprochement','Paiement retrouvé et rapproché de la pièce.'],['Calendrier','Échéance TVA signalée avec sa source officielle.'],['H','Valider avant toute déclaration ?']]},
+
+    hotel:{title:'Hôtel B&B, le siège d’agents',tags:['Orchestration','Acquisition','Données fictives'],
+      shots:[['media/hotel-bb-siege.jpg','Le siège : bureaux des agents, équipe et conversation (données fictives de démonstration)']],
+      lead:'Analyser un hôtel à reprendre mobilise veille, échanges avec les vendeurs, modélisation et livrables. Une équipe d’agents se répartit ce travail dans un siège opérationnel que l’humain pilote.',
+      story:'Un ami prépare une stratégie de rachat d’hôtels 2 et 3 étoiles pour constituer un groupe. Chaque dossier demande de la veille, des échanges, des analyses et des livrables d’investissement. J’ai construit pour lui un siège où chaque agent a un rôle, où les passages de relais sont visibles et où rien de sensible ne part sans sa validation. Ce siège héberge aussi le module de modélisation financière présenté plus haut : le modèle d’acquisition et la présentation investisseurs sont produits au sein de ce flux de travail.',
+      problem:['Annonces, échanges et dossiers dispersés entre outils.','Chaque analyse repart de zéro, sans mémoire commune.','Les livrables d’investissement demandent des allers-retours manuels.'],
+      how:['Veille et sourcing : détection et qualification d’hôtels sur un secteur défini.','Relations : suivi des échanges et brouillons de réponse.','Analyse et finance : modèle et scénarios.','Coordinateur : enchaîne les suites évidentes et pose la question à l’humain en cas de doute.'],
+      guard:'Les décisions sensibles (envoi, go ou no-go) passent par une validation humaine, et chaque passage de relais est visible.',
+      demo:'Mission : analyser une opportunité hôtelière (fictive)',
+      steps:[['Veille','3 annonces détectées, 1 retenue après croisement de sources.'],['Analyste','Modèle construit : scénario prudent et scénario central.'],['Qualité','Hypothèses d’occupation signalées à vérifier.'],['H','Valider le passage au livrable ?'],['Deck','Note d’investissement générée à partir de la mémoire partagée.']]},
+
+    conseil:{title:'HostOp Conseil, l’agent d’optimisation d’annonces',tags:['Conseil automatisé','Hospitalité','Service en ligne'],
+      shots:[['media/hostop-conseil-s1.jpg','Dossier exemple, partie 1 : texte source du site, titre et description proposés'],['media/hostop-conseil-s2.jpg','Dossier exemple, parties 2 et 3 : constats à confirmer, plan de présentation des photos']],
+      links:[['Télécharger le dossier exemple (PDF)','media/dossier-exemple-la-galerie.pdf'],['Page du service (HostOp)','https://www.ai-hostop.com/optimisation-annonce'],['Dossier exemple (La Galerie)','https://www.ai-hostop.com/optimisation-annonce/exemple']],
+      lead:'Un service de conseil distinct de l’application HostOp : l’exploitant d’un ou plusieurs logements demande un audit de son annonce, un agent prépare l’analyse selon une grille, et le livrable est relu par un humain avant remise.',
+      extra:'<p class="d-sub">Les trois forfaits</p><div class="tiers">'+
+        '<div class="tier"><h5>Annonce Express</h5><p class="for">1 logement, 1 plateforme, en français</p><ul><li>Titre et description prêts à publier</li><li>Liste des équipements à vérifier</li><li>Un ajustement inclus</li></ul><div class="ex">Exemple La Bibliothèque : <a href="https://www.ai-hostop.com/exemples/theresa/fr/express.pdf" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://www.ai-hostop.com/exemples/theresa/fr/express.pptx" target="_blank" rel="noopener noreferrer">PowerPoint</a></div></div>'+
+        '<div class="tier"><h5>Annonce Optimisée</h5><p class="for">Tout Express, et une analyse visuelle</p><ul><li>Ordre recommandé des photos</li><li>Brief de prises de vue à refaire</li><li>Recommandations détaillées</li></ul><div class="ex">Exemple La Galerie : <a href="https://www.ai-hostop.com/exemples/theresa/fr/optimisee.pdf" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://www.ai-hostop.com/exemples/theresa/fr/optimisee.pptx" target="_blank" rel="noopener noreferrer">PowerPoint</a></div></div>'+
+        '<div class="tier"><h5>Multi-plateforme bilingue</h5><p class="for">Airbnb et Booking.com, français et anglais</p><ul><li>Textes adaptés à chaque plateforme</li><li>Cohérence des informations entre annonces</li><li>Livraison prête à relire</li></ul><div class="ex">Exemple La Tudor : <a href="https://www.ai-hostop.com/exemples/theresa/fr/multiplateforme.pdf" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://www.ai-hostop.com/exemples/theresa/fr/multiplateforme.pptx" target="_blank" rel="noopener noreferrer">PowerPoint</a></div></div></div>'+
+        '<p class="d-hint">Porte d’entrée : un mini-diagnostic gratuit (trois améliorations personnalisées). Au-delà : pack conciergerie pour les exploitants de plusieurs logements, site direct, suivi du site, synchronisation avec HostOp.</p>'+
+        '<p class="d-sub">La suite d’agents, de l’analyse à l’envoi du dossier</p><ol class="chain">'+
+        '<li class="hu"><b>Demande</b>Le client remplit le questionnaire : forfait, profil, plateforme, faits qu’il confirme.<i>Client</i></li>'+
+        '<li class="ag"><b>Agent qualification</b>Vérifie le périmètre, extrait les champs, signale ce qui manque.<i>Modèle économique</i></li>'+
+        '<li class="ag"><b>Agent audit</b>Passe l’annonce à la grille : constats datés, sourcés, classés (confirmé, à confirmer).<i>Économique ou intermédiaire</i></li>'+
+        '<li class="ag"><b>Agent rédaction</b>Titre, description, équipements, plan photos, selon le forfait, à partir des seuls faits confirmés.<i>Modèle intermédiaire</i></li>'+
+        '<li class="ag"><b>Agent relecture</b>Contrôle factuel : aucun équipement ni performance inventé, cohérence entre plateformes.<i>Modèle avancé, sur exception</i></li>'+
+        '<li class="hu"><b>Validation humaine</b>Je relis, je valide, le paiement est confirmé par écrit.<i>Humain</i></li>'+
+        '<li class="ag"><b>Livraison</b>Dossier mis en forme en slides (PDF et PowerPoint) et envoyé au client, une révision incluse.<i>Après validation</i></li></ol>'+
+        '<p class="d-hint">Chaîne cible telle que je l’ai conçue dans mes documents d’exploitation, avec un budget plafonné et un registre par exécution. Aucun agent autonome n’est encore activé en production : chaque dossier est aujourd’hui relu et envoyé par un humain.</p>',
+      
+      story:'L’application HostOp automatise la gestion. Mais beaucoup de propriétaires et de petites conciergeries ont d’abord un problème de conversion : une annonce peu claire. J’ai séparé ce conseil de l’application pour l’offrir seul, à la carte, avec un mini-diagnostic gratuit comme porte d’entrée, sans abonnement ni engagement. L’agent structure le travail, la grille impose les faits, et l’humain garde la main.',
+      problem:['Une annonce confuse ou incomplète convertit mal, sans que l’exploitant sache pourquoi.','Un conseil en ligne se contente souvent de recettes génériques, voire de promesses de résultats.','Les contenus produits par IA risquent d’inventer des équipements ou des performances.'],
+      how:['Questionnaire sans compte : service souhaité, profil, nombre de logements, plateforme, objectif, faits confirmés par le demandeur.','Grille d’audit fixe : titre, introduction, espaces, équipements, accès, photos, cohérence, contraintes, conversion, conformité factuelle.','Chaque constat est daté, sourcé et classé (confirmé, contradictoire, à confirmer), avec une priorité et une action proposée.','Livrable : trois actions prioritaires, titre et description proposés, tableau des équipements, ordre des photos, puis une révision.'],
+      guard:'Aucun équipement, distance, avis ni performance n’est inventé, aucun résultat commercial n’est promis, et l’agent ne publie rien dans les comptes des clients. Les photos non examinées sont signalées comme telles. Une vérification humaine précède toute livraison, et le paiement reste confirmé par écrit.',
+      demo:'Parcours d’un dossier, de la demande à l’envoi',
+      note:'Chaîne cible, illustrée sans donnée client. Captures et PDF : mise en page reconstituée à partir du contenu source du dossier exemple HostOp (les PDF officiels sont sur la page du service).',
+      steps:[['Demande','Questionnaire rempli, faits confirmés par le demandeur.'],['Qualification','Périmètre vérifié, champs extraits, informations manquantes listées.'],['Audit','Annonce passée à la grille, constats datés et sourcés.'],['Rédaction','Titre, description, équipements et plan photos selon le forfait.'],['Relecture','Aucun fait inventé, cohérence entre plateformes contrôlée.'],['H','Valider le dossier et confirmer le paiement avant envoi ?'],['Livraison','Slides (PDF et PowerPoint) envoyées au client, une révision incluse.']]},
+
+    hostop:{title:'Hostop',tags:['Produit','Hospitalité','Gratuit'],
+      links:[['Voir le site HostOp','https://www.ai-hostop.com'],['Comment ça marche','https://www.ai-hostop.com/fonctionnement']],
+      shots:[['media/hostop-fonctionnement.jpg','Page « Fonctionnement » du site HostOp'],['media/hostop-dashboard.jpg','Tableau de bord : occupation, arrivées, statut des logements'],['media/hostop-validation.jpg','Validation humaine d’une réponse proposée par l’agent']],
+      lead:'Une application pour les propriétaires de locations courte durée : messages voyageurs, séjours, ménage et informations utiles réunis, sans abonnement ni commission.',
+      story:'Les conciergeries prélèvent une part des revenus pour un travail largement répétitif. J’ai voulu rendre ce travail accessible à tout propriétaire, gratuitement, avec une automatisation progressive où l’hôte valide chaque réponse tant qu’il le souhaite.',
+      problem:['Les messages voyageurs arrivent par plusieurs canaux.','La coordination ménage et arrivées passe par des messages dispersés.','Une conciergerie classique prélève une part des revenus.'],
+      how:['Connexion au channel manager pour récupérer les réservations.','Un agent prépare une réponse à partir des informations du logement.','Le planning du ménage se met à jour à chaque départ.','Une vue d’ensemble : calendrier, conversations, prochaines arrivées.'],
+      guard:'L’hôte valide, modifie ou refuse chaque réponse. Les actions externes sensibles passent par des garde-fous et un historique.',
+      demo:'Un message voyageur arrive',
+      note:'Captures du site public HostOp ; démonstration illustrative.',
+      steps:[['Agent voyageur','Message reçu : « Possible d’arriver avant 16h ? »'],['Agent voyageur','Brouillon proposé à partir des informations du logement.'],['H','Valider l’envoi de la réponse ?'],['Planning','Arrivée enregistrée, ménage ajusté.']]},
+
+    theresa:{title:'Theresa Suites et ses workflows',tags:['Site en ligne','Hospitalité','Automatisation'],
+      links:[['Site theresasuites.com','https://www.theresasuites.com/fr'],['Instagram @TheresaSuitesGiverny','https://www.instagram.com/TheresaSuitesGiverny']],
+      shots:[['media/theresa-galerie.jpg','Page d’une suite : galerie, tarif et module de réservation']],
+      lead:'Le site de Theresa Suites, trois suites dans une maison du XIXe siècle à Giverny, avec réservation directe, offres de séjour, journal et versions française et anglaise. Une chaîne de six workflows publie les photos sur Instagram.',
+      story:'Giverny accueille de très nombreux visiteurs de la fondation Monet chaque année, mais peu d’hébergements haut de gamme pour y passer la soirée. J’ai ouvert trois suites et construit le site pour réserver en direct, sans frais de plateforme, puis automatisé la publication de contenu avec une validation humaine avant chaque post.',
+      problem:['Les plateformes de réservation ajoutent des frais au prix affiché.','Publier régulièrement, en deux langues, coûte du temps.','La publication via l’API Meta demande une chaîne technique fragile.'],
+      how:['Une page par suite : galerie, équipements, tarif et dates.','Légendes bilingues par vision, validation sur Telegram.','Relais de l’image, publication via l’API Meta Graph, renouvellement automatique du jeton.'],
+      guard:'Rien n’est publié sans accord explicite sur Telegram. Tarifs et offres s’affichent avec leurs conditions.',
+      demo:'Une photo traverse le workflow',
+      note:'Capture du site public. Démonstration illustrative.',
+      steps:[['Entrée','Photo déposée.'],['Légende','Légende FR et EN proposée par vision.'],['H','Valider la légende sur Telegram ?'],['Relais','Image relayée vers le stockage.'],['Publication','Post publié via l’API Meta Graph.']]}
+  };
+
+  var dlg=$('#case-dialog'),box=$('#dialog-content'),timer=null,lastBtn=null;
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  function li(a){return a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')}
+  function media(c){
+    var h='';
+    if(c.video)h+='<div class="d-video" style="margin-bottom:18px"><video controls playsinline preload="metadata" poster="'+c.video.poster+'"><source src="'+c.video.src+'" type="video/mp4"></video></div>';
+    if(c.shots)h+='<div class="d-shots">'+c.shots.map(function(x){return '<figure><img src="'+x[0]+'" alt="'+esc(x[1])+'" loading="lazy"><figcaption>'+esc(x[1])+'</figcaption></figure>'}).join('')+'</div>';
+    return h;
+  }
+  function play(c){
+    var ul=$('.steps',box);ul.innerHTML='';clearTimeout(timer);var i=0;
+    (function next(){
+      if(i>=c.steps.length)return;
+      var s=c.steps[i++],human=s[0]==='H',el=document.createElement('li');
+      el.className='step'+(human?' human':'');
+      if(human){
+        el.innerHTML='<span class="who">Humain</span><p>'+esc(s[1])+'</p><button type="button">Valider</button>';
+        ul.appendChild(el);
+        el.querySelector('button').addEventListener('click',function(){this.outerHTML='<span class="ok">✓ Validé</span>';timer=setTimeout(next,600)});
+      }else{
+        el.innerHTML='<span class="who">'+esc(s[0])+'</span><p>'+esc(s[1])+'</p><span></span>';
+        ul.appendChild(el);timer=setTimeout(next,1000);
+      }
+    })();
+  }
+  function open(id,btn){
+    var c=CASES[id];if(!c)return;lastBtn=btn;
+    box.innerHTML='<div class="d-tags">'+c.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>'+
+      '<h3 id="dialog-title">'+esc(c.title)+'</h3><p class="d-lead">'+esc(c.lead)+'</p>'+
+      '<div class="d-story"><h4>Pourquoi je l’ai construit</h4><p>'+esc(c.story)+'</p></div>'+
+      '<div class="d-cols"><div class="d-box"><h4>Le problème</h4><ul>'+li(c.problem)+'</ul></div><div class="d-box"><h4>Ce que fait le système</h4><ul>'+li(c.how)+'</ul></div></div>'+media(c)+(c.extra||'')+
+      (c.links?'<p class="d-links">'+c.links.map(function(l){return '<a href="'+l[1]+'" target="_blank" rel="noopener noreferrer">'+esc(l[0])+' ↗</a>'}).join('')+'</p>':'')+
+      '<div class="d-box" style="margin-bottom:26px"><h4>Garde-fous et limites</h4><p>'+esc(c.guard)+'</p></div>'+
+      '<div class="demo"><div class="demo-head"><span><b>Démonstration</b> · '+esc(c.demo)+'</span><button type="button" id="replay">Rejouer</button></div><ol class="steps" aria-live="polite"></ol><p class="demo-note">'+esc(c.note||'Simulation illustrative sur données fictives, pas une capture d’un système en production.')+'</p></div>';
+    $('#replay',box).addEventListener('click',function(){play(c)});
+    if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}
+    dlg.scrollTop=0;play(c);
+  }
+  function close(){clearTimeout(timer);if(dlg.close){dlg.close()}else{dlg.removeAttribute('open')}if(lastBtn)lastBtn.focus()}
+  $$('[data-open]').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.open,b)})});
+  $('.dialog-close').addEventListener('click',close);
+  dlg.addEventListener('click',function(e){if(e.target===dlg)close()});
+  dlg.addEventListener('close',function(){clearTimeout(timer)});
+})();
+</script>
+</body>
+</html>
