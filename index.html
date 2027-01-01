@@ -176,6 +176,15 @@ dialog::backdrop{background:rgba(12,35,64,.62)}
 .demo-note{font-size:12.5px;color:var(--mute);margin-top:12px}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
+/* livres blancs */
+h1.title{font-size:clamp(28px,3.2vw,40px);line-height:1.15}
+.paper{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:center;padding:0 0 44px;margin-bottom:44px;border-bottom:1px solid var(--line)}
+.paper .cover img{width:100%;height:auto;box-shadow:0 18px 40px -24px rgba(12,35,64,.6)}
+.paper h2{font-family:var(--serif);font-weight:500;font-size:clamp(25px,2.8vw,34px);line-height:1.2;color:var(--navy);margin:10px 0 14px;text-wrap:balance}
+.paper p{color:var(--ink2);font-size:16.5px;max-width:600px}
+nav.main a{white-space:nowrap}
+@media (max-width:640px){nav.main{gap:0;justify-content:space-between}nav.main a{padding:8px 6px;font-size:13.5px}.paper{grid-template-columns:1fr;gap:26px}.paper .cover{max-width:200px}}
+
 .view[hidden]{display:none}
 .reveal{opacity:1}
 html:not(.no-js) .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
@@ -214,6 +223,7 @@ html:not(.no-js) .reveal.in{opacity:1;transform:none}
   <nav class="main" aria-label="Navigation principale">
     <a href="#projets" data-nav="projets">Réalisations</a>
     <a href="#methode" data-nav="methode">Méthode</a>
+    <a href="#livres-blancs" data-nav="livres-blancs">Livres blancs</a>
     <a href="#parcours" data-nav="parcours">Parcours</a>
   </nav>
   <a class="btn sm header-cta" href="#parcours">Me contacter</a>
@@ -226,7 +236,7 @@ html:not(.no-js) .reveal.in{opacity:1;transform:none}
   <div class="reveal">
     <p class="eyebrow">Banque · Private equity · Corporate finance</p>
     <h1>L’IA agentique au service des métiers de la <em>banque et de l’investissement.</em></h1>
-    <p class="lead">Consultant senior chez Sia Partners (Banque &amp; Assurance), je conçois des agents qui consolident, rapprochent, modélisent et documentent, avec une validation humaine à chaque décision et des sources toujours visibles.</p>
+    <p class="lead">Consultant senior en banque et assurance, je conçois des agents qui consolident, rapprochent, modélisent et documentent, avec une validation humaine à chaque décision et des sources toujours visibles.</p>
     <div class="hero-actions"><a class="btn" href="#finance">Voir les réalisations finance</a><a class="btn ghost" href="#parcours">Parcours et contact</a></div>
   </div>
   <aside class="panel reveal" aria-label="Domaines d’intervention">
@@ -367,6 +377,25 @@ html:not(.no-js) .reveal.in{opacity:1;transform:none}
 </div></section>
 </div>
 
+<div class="view" data-view="livres-blancs" hidden>
+<section class="block"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><p class="eyebrow">Livres blancs</p><h1 class="title">Idées et convictions</h1></div>
+    <p>Des textes pour partager une vision, sans but commercial.</p>
+  </div>
+  <!-- Pour ajouter un texte : dupliquer l’article ci-dessous, le plus récent en premier. -->
+  <article class="paper reveal">
+    <a class="cover" href="livres-blancs/banque-agentique.html" tabindex="-1" aria-hidden="true"><img src="livres-blancs/banque-agentique.jpg" alt="" width="744" height="1053" loading="lazy"></a>
+    <div>
+      <span class="kicker">Banque · IA agentique · Janvier 2027</span>
+      <h2>Et si une grande banque française incubait sa banque agentique ?</h2>
+      <p>À quoi ressemblerait une banque pensée pour les agents dès le premier jour ? Une vision personnelle, entre néobanques, crypto et grandes banques.</p>
+      <div class="hero-actions"><a class="btn" href="livres-blancs/banque-agentique.html">Lire en ligne</a><a class="btn ghost" href="livres-blancs/banque-agentique.pdf">Télécharger le PDF</a></div>
+    </div>
+  </article>
+</div></section>
+</div>
+
 <div class="view" data-view="parcours" hidden>
 <section class="block"><div class="wrap">
 <div id="about" class="reveal">
@@ -420,14 +449,14 @@ html:not(.no-js) .reveal.in{opacity:1;transform:none}
     rv.forEach(function(el){io.observe(el)});
   }else{rv.forEach(function(el){el.classList.add('in')})}
 
-  var MAP={projets:'projets',projects:'projets',finance:'projets',methode:'methode',method:'methode',parcours:'parcours',about:'parcours'};
+  var MAP={projets:'projets',projects:'projets',finance:'projets',methode:'methode',method:'methode',parcours:'parcours',about:'parcours','livres-blancs':'livres-blancs'};
   function route(){
     var h=(location.hash||'').slice(1),v=MAP[h]||'projets';
     $$('.view').forEach(function(el){el.hidden=el.dataset.view!==v});
     $$('[data-nav]').forEach(function(a){if(a.dataset.nav===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
     var t=h==='finance'?$('#finance'):null;
     if(t)t.scrollIntoView();else window.scrollTo(0,0);
-    document.title=({projets:'Réalisations',methode:'Méthode',parcours:'Parcours'})[v]+' — Antoine Labet, IA appliquée à la finance';
+    document.title=({projets:'Réalisations',methode:'Méthode',parcours:'Parcours','livres-blancs':'Livres blancs'})[v]+' — Antoine Labet, IA appliquée à la finance';
   }
   window.addEventListener('hashchange',route);route();
 
